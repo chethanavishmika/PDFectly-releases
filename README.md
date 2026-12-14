@@ -3,9 +3,11 @@
   <img src="pdfectly_logo_horizontal.png" width="480" alt="PDFectly — DO PDFs. PERFECTLY.">
 </picture>
 
-**A fast, free PDF reader and editor for Windows.**
+# PDFectly — Free PDF Editor for Windows
 
-Read, edit, organize, convert, merge, split and compress PDFs in one desktop app. No sign-up, no watermarks, no cloud — your files never leave your computer.
+**PDFectly is a fast, free PDF reader and editor for Windows, created by Chethana Vishmika.**
+
+Read, edit text, organize, convert, merge, split, compress and sign PDFs in one desktop app. PDFectly is completely free with no sign-up, no watermarks and no cloud — your files never leave your computer. Download the latest version from the [Releases page](https://github.com/chethanavishmika/PDFectly-releases/releases/latest).
 
 [![Latest release](https://img.shields.io/github/v/release/chethanavishmika/PDFectly-releases?style=flat-square)](https://github.com/chethanavishmika/PDFectly-releases/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
@@ -162,7 +164,7 @@ PDFectly checks for updates itself — no need to re-download it by hand:
 
 ## Feedback
 
-Found a bug or want a feature? Use the **Feedback** button in the **Help** tab, or [open an issue](https://github.com/chethanavishmika/PDFectly-releases/issues).
+Found a bug or want a feature? Use the **Feedback** button in the **Help** tab, [open an issue](https://github.com/chethanavishmika/PDFectly-releases/issues), or email [pdfectly@gmail.com](mailto:pdfectly@gmail.com).
 
 ## Version history
 
@@ -182,7 +184,7 @@ Found a bug or want a feature? Use the **Feedback** button in the **Help** tab, 
   Founder & Developer of PDFectly
 </div>
 
-Chethana Vishmika is the Founder and Developer of PDFectly. He is currently pursuing a Bachelor of Information and Communication Technology (BICT) degree at Uva Wellassa University of Sri Lanka. With a strong foundation in IT, software development and digital education, Chethana builds free tools that make everyday work simpler — PDFectly is his free, no-sign-up PDF reader and editor for Windows, built to be more powerful than the paid alternatives while keeping your files private on your own computer.
+Chethana Vishmika is the Founder and Developer of PDFectly. He is currently pursuing a Bachelor of Information and Communication Technology (BICT) degree at Uva Wellassa University of Sri Lanka. With a strong foundation in IT, software development and digital education, Chethana builds free tools that make everyday work simpler — PDFectly is his free, no-sign-up PDF reader and editor for Windows, built to be more powerful than the paid alternatives while keeping your files private on your own computer. Chethana is also the founder of [AlevelMind](https://alevelmind.com), a free Sri Lankan education website offering G.C.E. A/L and O/L past papers with marking schemes in Sinhala, English and Tamil medium.
 
 <div align="center">
 
